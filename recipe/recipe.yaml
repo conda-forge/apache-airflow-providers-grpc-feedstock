@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-grpc
-  version: "3.10.1"
+  version: "3.10.2"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_grpc-${{ version }}.tar.gz
-  sha256: 98b33dd50da44845282dfe62c1b3143479530754db223484f6196652a06c4352
+  sha256: 5a01b7ad6d7214de1741d06b74d9e7161380965de9ad93a68e7a03a7c31d9779
 
 build:
   noarch: python
