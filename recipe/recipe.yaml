@@ -19,13 +19,12 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - flit-core ==4.1.0
+    - flit-core ==4.2.0
   run:
     - python >=${{ python_min }}
     - apache-airflow >=2.11.0
     - apache-airflow-providers-common-compat >=1.8.0
     - google-auth >=1.0.0,<3.0.0
-    - google-auth-httplib2 >=0.0.1
     - grpcio >=1.59.0
 
 tests:
